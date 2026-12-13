@@ -224,3 +224,8 @@ __marimo__/
 
 # Database
 *.sqlite3
+
+# React / Vite
+node_modules/
+frontend/dist/
+
