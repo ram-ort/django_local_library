@@ -4,6 +4,7 @@ from .forms import ClienteForm
 from rest_framework import viewsets
 from .serializers import ClienteSerializer
 
+
 def inicio(request):
     return render(request, 'clientes/inicio.html')
 

@@ -1,0 +1,106 @@
+
+.clientes {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+.clientes h2 {
+  color: #243b53;
+  margin-bottom: 10px;
+}
+
+.descripcion {
+  color: #627d98;
+  margin-bottom: 25px;
+}
+
+.formulario-clientes,
+.listado-clientes {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.formulario-clientes form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.formulario-clientes label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: bold;
+}
+
+.formulario-clientes input:not([type="checkbox"]) {
+  padding: 10px;
+  border: 1px solid #bcccdc;
+  border-radius: 5px;
+}
+
+.formulario-clientes .campo-checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.formulario-clientes button {
+  padding: 12px;
+  background: #1769aa;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.formulario-clientes button:hover {
+  background: #0d477a;
+}
+
+.listado-clientes {
+  overflow-x: auto;
+}
+
+.listado-clientes table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.listado-clientes th,
+.listado-clientes td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.listado-clientes th {
+  background: #eaf2f8;
+}
+
+.mensaje-error {
+  color: #c62828;
+}
+
+@media (max-width: 650px) {
+  .formulario-clientes form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.boton-eliminar {
+  padding: 8px 12px;
+  background: #c62828;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.boton-eliminar:hover {
+  background: #8e0000;
+}
